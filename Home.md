@@ -1,3 +1,5 @@
+
+![Team photo](https://github.com/user-attachments/assets/272cca38-157d-4547-a53c-08a78ac5c1eb)
 # Skin, crown panel FR61 to FR79, rear barrel - Permitted damage
 ## DMC: BD500-A-J53-61-01-01ABA-661A-A
 ## Language: sx/US
